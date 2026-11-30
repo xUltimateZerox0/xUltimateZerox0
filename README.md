@@ -2,6 +2,7 @@
 <h3 align="center">A sysadmin passionate about networking, cybersecurity and system architectures.</h3>
 
 - 🔭 At the moment i'm working on [my NixOS system configuration](https://github.com/xUltimateZerox0/MyNixOS)
+  (Obviously it'a private repo, opsec come first)
 
 - 🌱 I’m currently learning **ITPS (Computer Science & Software Production Technologies) at the University of Bari Aldo Moro (UNIBA)**
 
